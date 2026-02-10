@@ -1,0 +1,129 @@
+.about {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100dvh;
+    padding: 30px 0;
+     @media(max-width:950px) {
+        padding: 0;
+        padding-top:30px ;
+        height: 100%;
+    }
+
+}
+
+.about__title {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.about__container {
+    width: 95%;
+    height: 700px;
+    margin: auto;
+    display: flex;
+
+    @media(max-width:950px) {
+        flex-direction: column;
+        height: auto;
+    }
+}
+
+.about__figure {
+    width: 50%;
+    height: 100%;
+
+    img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    @media(max-width:950px) {
+        width: 100%;
+
+        img {
+            aspect-ratio: 4/2;
+            object-fit: cover;
+        }
+    }
+}
+
+.about__text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 30px;
+    padding: 20px;
+
+    h2 {
+        letter-spacing: 2px;
+    }
+
+    p {
+        font-family: var(--font-anek), sans-serif;
+        font-weight: 600;
+        font-size: clamp(0.9rem, 3vw, 1.1rem);
+        color: var(--text-color-2);
+
+        &::before {
+            content: "| ";
+            font-weight: bold;
+
+        }
+    }
+
+    @media(max-width:950px) {
+        width: 100%;
+        height: 100%;
+        gap: 20px;
+        padding: 0;
+        padding-top: 20px;
+
+        a{
+            display: block;
+            width: 100%;
+            text-align: center;
+        }
+    }
+}
+
+.about__social {
+    display: flex;
+    gap: 10px;
+
+    a {
+        background-color: var(--bg-color-2);
+        padding: 10px;
+        border-radius: 5px;
+    }
+}
+
+.about__zap {
+    display: flex;
+    align-items: center;
+    gap: 5;
+    background-color: var(--bg-color-1);
+    outline: 1px solid var(--main-color);
+    color: var(--main-color);
+    padding: 15px 10px;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+
+    i {
+        font-size: 1.3rem;
+    }
+
+    &:hover {
+        background-color: var(--main-color);
+        outline: none;
+        color: #fff;
+
+        i {
+            color: rgb(2, 90, 2);
+        }
+    }
+}

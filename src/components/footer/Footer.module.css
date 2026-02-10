@@ -1,0 +1,24 @@
+.footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    gap: 15px;
+    background-color: var(--bg-color-2);
+}
+
+.footer__img{
+    height: 100px;
+}
+
+.footer__copy{
+    text-transform: uppercase;
+}
+
+.footer__name{
+    font-family: var(--font-anek), sans-serif;
+    letter-spacing: 1.1px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}

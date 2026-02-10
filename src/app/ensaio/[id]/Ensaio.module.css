@@ -1,0 +1,18 @@
+.photos_shoot{
+    padding-bottom: 60px;
+}
+.photos_shoot__header {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.photos_shoot__headerTitle {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: clamp(1rem, 5vw, 1.8rem);
+}
+
+.photos_shoot__headerInfo {
+    font-family: var(--font-anek), sans-serif;
+    letter-spacing: 1.1px;
+}

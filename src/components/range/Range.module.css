@@ -1,0 +1,21 @@
+.range{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.range__line{
+    height: min(50px,10vw);
+    width: 200%;
+    background-image: url("/range.png");
+    background-position: center;
+    background-size: contain;
+    transform: rotate(-3deg) translateY(-50px);
+    overflow: hidden;
+    opacity: 0.3;
+
+    @media(max-width:950px){
+        transform: rotate(-5deg) translateY(0);
+        z-index: -100;
+    }
+}

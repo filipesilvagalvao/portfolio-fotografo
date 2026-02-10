@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --main-color: #bd9366;
+  --second-color: #cc8335;
+  --bg-color-1: #000000;
+  --bg-color-2: #383838;
+  --bg-color-3: #666565;
+  --text-color-1: #dddddd;
+  --text-color-2: #abb0b4;
+  --border-color: #616161;
+}
+
+body {
+  background-color: var(--bg-color-1);
+  color: var(--text-color-1);
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-color-1);
+}
+
+.lg-react-element{
+  column-count: 3;
+  column-gap: 10px;
+
+  @media(max-width:850px){
+    column-count: 2;
+  }
+}
+

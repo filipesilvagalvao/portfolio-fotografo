@@ -1,0 +1,43 @@
+.card{
+    width: 100%;
+    outline: 1px solid var(--border-color);
+    position: relative;
+   
+}
+
+.card__img{
+    width: 100%;
+}
+
+.card__caption{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-color-1);
+    font-family: var(--font-anek), sans-serif;
+    letter-spacing: 1.1px;
+    h3{
+        font-size: clamp(0.9rem,2.5vw,1.2px);
+    }
+}
+
+.card__link{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--main-color);
+    position: absolute;
+    top: 0;
+    right:0;
+    font-size: min(3.5rem,10vw);
+    width: 100%;
+    height: 100%;
+    background-color: #0000006e;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+
+    &:hover{
+        opacity: 1;
+    }
+}
